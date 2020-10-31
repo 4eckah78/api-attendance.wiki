@@ -1,0 +1,48 @@
+# URI сервера - https://attendance-control-backend.herokuapp.com/
+
+------------------------------
+
+## Запросы
+
+------------------------------
+
+
+### Вход - /token/login
+
+method: ```POST```
+
+body: 
+
+| key      | type     |
+|----------|----------|
+| email | *string* |
+| password | *string* |
+
+Возращаемые данные:
+
+| key   | value            |
+|-------|------------------|
+| id    | *int*            |
+| token | *string*         |
+
+---------------------------------
+
+### Регистрация - /registration
+
+method: ```POST```
+
+body:
+
+| key      | type     |
+|----------|----------|
+| email | *string* |
+| password | *string* |
+
+Возвращаемые данные:
+
+| key   | value            |
+|-------|------------------|
+| id    | *int*            |
+| token | *string*         |
+
+-------------------------------------
