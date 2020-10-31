@@ -18,13 +18,38 @@ headers:
 
 Возвращаемые данные:
 
-| key         | value                                                     |
-|-------------|-----------------------------------------------------------|
-| id          | *string*                                                  |
-| email        | *string*                                                  |
-| first_name| *string*                                                  |
-| last_name| *string*                          |
-| is_superuser| bool                                                |
-| table_name| *string*  |
+| key         | value       |
+|-------------|-------------|
+| id          | *int*       |
+| email       | *string*    |
+| first_name  | *string*    |
+| last_name   | *string*    |
+| is_superuser| *bool*      |
+| table_name  | *string*    |
+
+----------------------------------------------------------
+
+### PUT GET DELETE одного пользователя: /users/{id}
+
+method: ```GET```, ```PUT```, ```DELETE```
+
+headers:
+
+| key           | value              |
+|---------------|--------------------|
+| Authorization | Token ```token``` |
+
+Возвращаемые данные:
+
+| key         | value       |
+|-------------|-------------|
+| id          | *int*       |
+| email       | *string*    |
+| first_name  | *string*    |
+| last_name   | *string*    |
+| is_superuser| *bool*      |
+| table_name  | *string*    |
+
+При удалении - статус 204 No Content
 
 ----------------------------------------------------------
