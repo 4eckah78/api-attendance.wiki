@@ -24,7 +24,7 @@ body: (аватар и всё что после vacation_days - необязат
 | first_name  | *string*    |
 | second_name  | *string*    |
 | patronymic   | *string*    |
-| avatar_path| *string*      |
+| avatar | *string*      |
 | hour_norm  | *int* (```1``` - 36, ```2``` - 40 часов)   |
 | vacation_days  | *int*    |
 | vacations  | *список id отпусков работника*   |
@@ -58,7 +58,7 @@ headers:
 | first_name  | *string*    |
 | second_name  | *string*    |
 | patronymic   | *string*    |
-| avatar_path| *string*      |
+| avatar | *string*      |
 | hour_norm  | *int* (```1``` - 36, ```2``` - 40 часов)   |
 | vacation_days  | *int*    |
 | vacations  | *список id отпусков работника*   |
@@ -102,7 +102,7 @@ body:
 | first_name  | *string*    |
 | second_name  | *string*    |
 | patronymic   | *string*    |
-| avatar_path| *string*      |
+| avatar | *string*      |
 | hour_norm  | *int* (```1``` - 36, ```2``` - 40 часов)   |
 | vacation_days  | *int*    |
 | vacations  | *список id отпусков работника*   |
