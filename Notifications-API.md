@@ -20,7 +20,6 @@ body:
 
 | key         | value       |
 |-------------|-------------|
-| id          | *int*       |
 | is_gap | *bool*  |
 | lateness | *int* |
 | gap   | *int*    |
@@ -85,7 +84,6 @@ body:
 
 | key         | value       |
 |-------------|-------------|
-| id          | *int*       |
 | is_gap | *bool*  |
 | lateness | *int* |
 | gap   | *int*    |
