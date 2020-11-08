@@ -44,7 +44,7 @@ headers:
 | key         | value       |
 |-------------|-------------|
 | id          | *int*       |
-| time_of_lateness | ```YYYY```-```MM```-```DD```T```HH```:```MM```:```SS```Z   |
+| time_of_lateness | ```YYYY```-```MM```-```DD```T```HH```:```MM```:```SS```Z (например "2020-11-08T23:06:46.920042+03:00")  |
 | worker | *int*    |
 
 
