@@ -20,7 +20,6 @@ body:
 
 | key         | value       |
 |-------------|-------------|
-| id          | *int*       |
 | start_date  | ```YYYY```-```MM```-```DD```  |
 | end_date  | ```YYYY```-```MM```-```DD```     |
 | worker   | *int*    |
@@ -83,7 +82,6 @@ body:
 
 | key         | value       |
 |-------------|-------------|
-| id          | *int*       |
 | start_date  | ```YYYY```-```MM```-```DD```  |
 | end_date  | ```YYYY```-```MM```-```DD```     |
 | worker   | *int*    |
