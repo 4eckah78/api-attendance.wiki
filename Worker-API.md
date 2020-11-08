@@ -16,22 +16,16 @@ headers:
 |---------------|--------------------|
 | Authorization | Token ```token``` |
 
-body: (аватар и всё что после vacation_days - необязательно вроде)
+body:
 
 | key         | value       |
 |-------------|-------------|
-| id          | *int*       |
 | first_name  | *string*    |
 | second_name  | *string*    |
 | patronymic   | *string*    |
 | avatar | *string*      |
 | hour_norm  | *int* (```1``` - 36, ```2``` - 40 часов)   |
 | vacation_days  | *int*    |
-| vacations  | список ```id``` отпусков работника   |
-| gaps  | список ```id``` пропусков работника    |
-| latenesses |  список ```id``` опозданий работника    |
-| exits  |  список ```id``` выходов работника    |
-| enters  |  список ```id``` входов работника    |
 
 ----------------------------------------------------------
 
@@ -97,7 +91,6 @@ body:
 
 | key         | value       |
 |-------------|-------------|
-| id          | *int*       |
 | first_name  | *string*    |
 | second_name  | *string*    |
 | patronymic   | *string*    |
