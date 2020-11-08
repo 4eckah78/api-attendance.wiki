@@ -16,7 +16,7 @@ headers:
 |---------------|--------------------|
 | Authorization | Token ```token``` |
 
-body:
+body: (аватар и всё что после vacation_days - необязательно вроде)
 
 | key         | value       |
 |-------------|-------------|
@@ -27,7 +27,6 @@ body:
 | avatar_path| *string*      |
 | hour_norm  | *int* (```1``` - 36, ```2``` - 40 часов)   |
 | vacation_days  | *int*    |
-
 | vacations  | *список id отпусков работника*   |
 | gaps  | *список id отпусков работника*    |
 | latenesses |  *список id опозданий работника*    |
