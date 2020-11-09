@@ -30,9 +30,9 @@ body:
 
 ### Получение всех входов/одного входа (для выходов всё аналогично тока с exit):
 
-/enter
+/worker/{worker_id}/enters(exits)/ 
 
-/enter/{id}
+/enter(exits)/{id}
 
 
 method: ```GET```
