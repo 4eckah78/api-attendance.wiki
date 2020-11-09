@@ -28,7 +28,7 @@ body:
 
 ### Получение всех отпусков/одного отпуска:
 
-/gap
+/worker/{worker_id}/gaps/
 
 /gap/{id}
 
