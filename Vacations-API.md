@@ -28,7 +28,7 @@ body:
 
 ### Получение всех отпусков/одного отпуска:
 
-/vacation
+/worker/{worker_id}/vacations/
 
 /vacation/{id}
 
