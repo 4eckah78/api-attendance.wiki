@@ -26,7 +26,7 @@ body:
 
 ### Получение всех опозданий/одного опоздания:
 
-/lateness
+/worker/{worker_id}/latenesses
 
 /lateness/{id}
 
