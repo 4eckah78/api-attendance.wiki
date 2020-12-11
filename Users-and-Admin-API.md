@@ -75,7 +75,6 @@ worker:
 | vacation_days  | *int*    |
 | start_day | *hh:mm:ss.zzzzzz* (z - миллисекунды)   |
 | end_day | *hh:mm:ss.zzzzzz* (z - миллисекунды)   |
-| user  | *int*    |
 | vacations | [vacation1, vacation2, ...]    |
 | gaps | [gap1, gap2, ...]    |
 | latenesses | [lateness1, lateness2, ...]    |
