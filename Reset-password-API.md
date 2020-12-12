@@ -37,6 +37,7 @@ body:
 | key         | value       |
 |-------------|-------------|
 | token | *string*  |
+| id | *int*  |
 
 status = 200
 
