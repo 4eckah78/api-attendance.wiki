@@ -22,7 +22,7 @@ body:
 
 | key   | value            |
 |-------|------------------|
-| user    | *{"id": ```int```, "is_superuser":```bool```}*            |
+| user    | {"id": ```int```, "is_superuser":```bool```}          |
 | key | *string*         |
 
 ---------------------------------
