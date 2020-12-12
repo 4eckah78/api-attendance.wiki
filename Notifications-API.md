@@ -6,7 +6,7 @@
 
 ------------------------------
 
-### Создание уведомления: /notification
+### Создание уведомления: /notification/
 
 method: ```POST```
 
@@ -29,9 +29,9 @@ body:
 
 ### Получение всех уведомлений/уведомления отпуска:
 
-/notification
+/notification/
 
-/notification/{id}
+/notification/{id}/
 
 
 method: ```GET```
@@ -56,7 +56,7 @@ headers:
 ----------------------------------------------------------
 
 
-### Удаление одного уведомления: /notification/{id}
+### Удаление одного уведомления: /notification/{id}/
 
 method: ```DELETE```
 
