@@ -58,6 +58,7 @@ notifcation:
 
 | key         | value       |
 |-------------|-------------|
+| id          | *int*       |
 | is_gap | *bool*  |
 | lateness | *int* |
 | gap   | *int*    |
@@ -67,6 +68,7 @@ worker:
 
 | key         | value       |
 |-------------|-------------|
+| id          | *int*       |
 | first_name  | *string*    |
 | second_name  | *string*    |
 | patronymic   | *string*    |
@@ -85,6 +87,7 @@ vacation:
 
 | key         | value       |
 |-------------|-------------|
+| id          | *int*       |
 | start_date  | ```YYYY```-```MM```-```DD```  |
 | end_date  | ```YYYY```-```MM```-```DD```     |
 | worker   | *int*    |
