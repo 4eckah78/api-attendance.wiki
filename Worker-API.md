@@ -26,8 +26,8 @@ body:
 | avatar | *string*      |
 | hour_norm  | *int* (```1``` - 36, ```2``` - 40 часов)   |
 | vacation_days  | *int*    |
-| start_day |  ```YYYY```-```MM```-```DD```T```HH```:```MM```:```SS```Z  |
-| end_day |  ```YYYY```-```MM```-```DD```T```HH```:```MM```:```SS```Z  |
+| start_day | *hh:mm* |
+| end_day | *hh:mm* |
 
 ----------------------------------------------------------
 
@@ -56,8 +56,8 @@ headers:
 | patronymic   | *string*    |
 | avatar | *string*      |
 | hour_norm  | *int* (```1``` - 36, ```2``` - 40 часов)   |
-| start_day |  ```YYYY```-```MM```-```DD```T```HH```:```MM```:```SS```Z  |
-| end_day |  ```YYYY```-```MM```-```DD```T```HH```:```MM```:```SS```Z  |
+| start_day | *hh:mm* |
+| end_day | *hh:mm* |
 | vacation_days  | *int*    |
 | vacations  | список ```id``` отпусков работника   |
 | gaps  | список ```id``` пропусков работника    |
@@ -101,8 +101,8 @@ body:
 | avatar | *string*      |
 | hour_norm  | *int* (```1``` - 36, ```2``` - 40 часов)   |
 | vacation_days  | *int*    |
-| start_day |  ```YYYY```-```MM```-```DD```T```HH```:```MM```:```SS```Z  |
-| end_day |  ```YYYY```-```MM```-```DD```T```HH```:```MM```:```SS```Z  |
+| start_day | *hh:mm* |
+| end_day | *hh:mm* |
 | vacations  | список ```id``` отпусков работника   |
 | gaps  | список ```id``` пропусков работника    |
 | latenesses |  список ```id``` опозданий работника    |
