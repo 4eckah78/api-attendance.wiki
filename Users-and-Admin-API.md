@@ -75,8 +75,8 @@ worker:
 | avatar | *string*      |
 | hour_norm  | *int* (```1``` - 36, ```2``` - 40 часов)   |
 | vacation_days  | *int*    |
-| start_day | *hh:mm:ss.zzzzzz* (z - миллисекунды)   |
-| end_day | *hh:mm:ss.zzzzzz* (z - миллисекунды)   |
+| start_day | *hh:mm* |
+| end_day | *hh:mm* |
 | vacations | [vacation1, vacation2, ...]    |
 | gaps | [gap1, gap2, ...]    |
 | latenesses | [lateness1, lateness2, ...]    |
