@@ -30,7 +30,7 @@ headers:
 
 ----------------------------------------------------------
 
-### PUT GET DELETE одного пользователя: /users/{id}/
+### PUT GET DELETE одного пользователя: /users/{id}/?year=2020&month=12
 
 method: ```GET```, ```PUT```, ```DELETE```
 
