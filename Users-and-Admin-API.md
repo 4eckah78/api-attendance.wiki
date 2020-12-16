@@ -63,6 +63,8 @@ notifcation:
 | lateness | *int* |
 | gap   | *int*    |
 | user | *int*    |
+| worker   | *int*    |
+| date | если is_gap=true то *yyyy-mm-dd*, иначе  *yyy-mm-ddThh:mm:ss*|
 
 worker:
 
