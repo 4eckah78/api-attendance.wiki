@@ -26,7 +26,6 @@ headers:
 | last_name   | *string*    |
 | is_superuser| *bool*      |
 | table_name  | *string*    |
-| table_name  | *string*    |
 
 ----------------------------------------------------------
 
